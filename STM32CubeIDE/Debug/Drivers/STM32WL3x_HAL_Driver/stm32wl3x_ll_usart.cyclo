@@ -1,0 +1,12 @@
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_usart.h:663:26:LL_USART_IsEnabled	2
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_usart.h:1229:22:LL_USART_SetPrescaler	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_usart.h:1309:22:LL_USART_SetStopBitsLength	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_usart.h:1734:22:LL_USART_SetHWFlowCtrl	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_usart.h:1885:22:LL_USART_SetBaudRate	4
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:827:22:LL_APB1_GRP1_ForceReset	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:852:22:LL_APB1_GRP1_ReleaseReset	1
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_usart.c:141:13:LL_USART_DeInit	2
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_usart.c:178:13:LL_USART_Init	5
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_usart.c:274:6:LL_USART_StructInit	1
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_usart.c:301:13:LL_USART_ClockInit	2
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Drivers/STM32WL3x_HAL_Driver/Src/stm32wl3x_ll_usart.c:348:6:LL_USART_ClockStructInit	1

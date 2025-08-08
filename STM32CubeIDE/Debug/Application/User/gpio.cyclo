@@ -1,0 +1,3 @@
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:202:22:LL_AHB1_GRP1_EnableClock	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_gpio.h:881:22:LL_GPIO_ResetOutputPin	1
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Projects/NUCLEO-WL33CC/Templates_LL_Test/Src/gpio.c:38:6:MX_GPIO_Init	1

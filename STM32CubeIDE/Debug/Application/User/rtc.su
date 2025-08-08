@@ -1,0 +1,3 @@
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:821:22:LL_RCC_LSCO_SetSource	16	static
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:416:22:LL_APB0_GRP1_EnableClock	24	static
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Projects/NUCLEO-WL33CC/Templates_LL_Test/Src/rtc.c:28:6:MX_RTC_Init	24	static

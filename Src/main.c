@@ -19,6 +19,9 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "usart.h"
+#include "rtc.h"
+#include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -91,6 +94,10 @@ int main(void)
   /* USER CODE END SysInit */
 
   /* Initialize all configured peripherals */
+  MX_GPIO_Init();
+  MX_LPUART1_UART_Init();
+  MX_USART1_UART_Init();
+  MX_RTC_Init();
   /* USER CODE BEGIN 2 */
 
   /* USER CODE END 2 */
@@ -112,21 +119,40 @@ int main(void)
   */
 void SystemClock_Config(void)
 {
+  LL_RCC_LSI_Enable();
+
+   /* Wait till LSI is ready */
+  while(LL_RCC_LSI_IsReady() != 1)
+  {
+  }
+
+   /* Set HSE Capacitor Tuning */
+  LL_RCC_HSE_SetCapacitorTuning(CFG_HW_RCC_HSE_CAPACITOR_TUNE);
+
+   /* Set HSE startup Current */
+ LL_RCC_HSE_SetStartupCurrent(0);
+
+   /* Set HSE Amplitude Threshold */
+ LL_RCC_HSE_SetAmplitudeThreshold(0);
+
+   /* Set HSE Current Control */
+  LL_RCC_HSE_SetCurrentControl(40);
+
+   /* Enable the HSE */
+  LL_RCC_HSE_Enable();
+
+   /* Wait till HSE is ready */
+  while(LL_RCC_HSE_IsReady() != 1)
+
   LL_FLASH_SetLatency(LL_FLASH_WAIT_STATES_1);
+  LL_RCC_SetSysClkSource(LL_RCC_SYS_HSE);
+  LL_RCC_SetDirectHSEPrescaler(LL_RCC_DIRECT_HSE_DIV_1);
 
-   /* Enable the HSI*/
-  LL_RCC_HSI_Enable();
-/* Wait till HSI is ready */
-  while(LL_RCC_HSI_IsReady() != 1U);
+   /* Update the SystemCoreClock global variable */
+  LL_SetSystemCoreClock(48000000);
 
-  LL_RCC_SetSysClkSource(LL_RCC_SYS_HSI);
-  LL_RCC_SetRC64MPLLPrescaler(LL_RCC_RC64MPLL_DIV_1);
-
- /* Update the SystemCoreClock global variable */
-  LL_SetSystemCoreClock(64000000);
-
- /* Configure the source of time base considering new system clocks settings*/
-  LL_Init1msTick(64000000);
+   /* Configure the source of time base considering new system clocks settings*/
+  LL_Init1msTick(48000000);
 }
 
 /**

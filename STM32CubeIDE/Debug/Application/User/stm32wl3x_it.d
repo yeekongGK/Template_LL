@@ -1,7 +1,7 @@
 Application/User/stm32wl3x_it.o: \
  C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Projects/NUCLEO-WL33CC/Templates_LL_Test/Src/stm32wl3x_it.c \
  ../../Inc/main.h \
- ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_pwr.h \
+ ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_lpuart.h \
  ../../../../../Drivers/CMSIS/Device/ST/STM32WL3X/Include/stm32wl3x.h \
  ../../../../../Drivers/CMSIS/Device/ST/STM32WL3X/Include/stm32wl3xx.h \
  ../../../../../Drivers/CMSIS/Include/core_cm0plus.h \
@@ -11,6 +11,7 @@ Application/User/stm32wl3x_it.o: \
  ../../../../../Drivers/CMSIS/Include/mpu_armv7.h \
  ../../../../../Drivers/CMSIS/Device/ST/STM32WL3X/Include/system_stm32wl3x.h \
  ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h \
+ ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_pwr.h \
  ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h \
  ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_system.h \
  ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_cortex.h \
@@ -20,9 +21,11 @@ Application/User/stm32wl3x_it.o: \
  ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_dmamux.h \
  ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_gpio.h \
  ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_pwr.h \
+ ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rtc.h \
+ ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_usart.h \
  ../../Inc/stm32wl3x_it.h
 ../../Inc/main.h:
-../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_pwr.h:
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_lpuart.h:
 ../../../../../Drivers/CMSIS/Device/ST/STM32WL3X/Include/stm32wl3x.h:
 ../../../../../Drivers/CMSIS/Device/ST/STM32WL3X/Include/stm32wl3xx.h:
 ../../../../../Drivers/CMSIS/Include/core_cm0plus.h:
@@ -32,6 +35,7 @@ Application/User/stm32wl3x_it.o: \
 ../../../../../Drivers/CMSIS/Include/mpu_armv7.h:
 ../../../../../Drivers/CMSIS/Device/ST/STM32WL3X/Include/system_stm32wl3x.h:
 ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_pwr.h:
 ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:
 ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_system.h:
 ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_cortex.h:
@@ -41,4 +45,6 @@ Application/User/stm32wl3x_it.o: \
 ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_dmamux.h:
 ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_gpio.h:
 ../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_pwr.h:
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rtc.h:
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_usart.h:
 ../../Inc/stm32wl3x_it.h:

@@ -27,8 +27,10 @@ extern "C" {
 #endif
 
 /* Includes ------------------------------------------------------------------*/
-#include "stm32wl3x_ll_pwr.h"
+
+#include "stm32wl3x_ll_lpuart.h"
 #include "stm32wl3x_ll_rcc.h"
+#include "stm32wl3x_ll_pwr.h"
 #include "stm32wl3x_ll_bus.h"
 #include "stm32wl3x_ll_system.h"
 #include "stm32wl3x_ll_cortex.h"
@@ -36,6 +38,8 @@ extern "C" {
 #include "stm32wl3x_ll_dma.h"
 #include "stm32wl3x_ll_dmamux.h"
 #include "stm32wl3x_ll_gpio.h"
+#include "stm32wl3x_ll_rtc.h"
+#include "stm32wl3x_ll_usart.h"
 
 #if defined(USE_FULL_ASSERT)
 #include "stm32_assert.h"
@@ -67,6 +71,8 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define LED_Pin LL_GPIO_PIN_8
+#define LED_GPIO_Port GPIOB
 #ifndef NVIC_PRIORITYGROUP_0
 #define NVIC_PRIORITYGROUP_0         ((uint32_t)0x00000007) /*!< 0 bit  for pre-emption priority,
                                                                  4 bits for subpriority */
