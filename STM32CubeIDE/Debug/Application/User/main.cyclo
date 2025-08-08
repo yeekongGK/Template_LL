@@ -1,0 +1,14 @@
+../../../../../Drivers/CMSIS/Include/core_cm0plus.h:850:22:__NVIC_SetPriority	2
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:640:22:LL_RCC_HSI_Enable	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:662:26:LL_RCC_HSI_IsReady	2
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:1085:22:LL_RCC_SetSysClkSource	3
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:1168:22:LL_RCC_SetSMPSPrescaler	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:1199:22:LL_RCC_KRM_Enable	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:1231:22:LL_RCC_KRM_SetRateMultiplier	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_rcc.h:1491:22:LL_RCC_SetRC64MPLLPrescaler	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_bus.h:416:22:LL_APB0_GRP1_EnableClock	1
+../../../../../Drivers/STM32WL3x_HAL_Driver/Inc/stm32wl3x_ll_system.h:1300:22:LL_FLASH_SetLatency	1
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Projects/NUCLEO-WL33CC/Templates_LL_Test/Src/main.c:64:5:main	1
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Projects/NUCLEO-WL33CC/Templates_LL_Test/Src/main.c:113:6:SystemClock_Config	2
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Projects/NUCLEO-WL33CC/Templates_LL_Test/Src/main.c:136:6:PeriphCommonClock_Config	1
+C:/Users/yee-kong.chong/STM32Cube/Repository/STM32Cube_FW_WL3_V1.1.0/Projects/NUCLEO-WL33CC/Templates_LL_Test/Src/main.c:153:6:Error_Handler	1
